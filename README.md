@@ -1,0 +1,1 @@
+# new-wmart-pos-sql-script
